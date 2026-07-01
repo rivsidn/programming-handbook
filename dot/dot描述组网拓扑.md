@@ -21,4 +21,3 @@ digraph {
 - node label 中标识的是设备的管理IP
 - edge label 中表示的是设备的接口IP，其中 headlabel 是头接口;
 
-
