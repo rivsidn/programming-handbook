@@ -2,6 +2,9 @@
 
 - [Introduction](README.md)
 
+## 汇编
+
+- [x86 与 GNU 汇编示例](ASM/README.md)
 
 ## bash
 
@@ -87,6 +90,18 @@
 - [makefile](makefile/README.md)
   - [makefile难点介绍](makefile/makefile难点介绍.md)
   - [makefile常用函数](makefile/makefile常用函数.md)
+  - [Makefile 的内容组成](makefile/examples/内容组成.md)
+  - [变量赋值](makefile/examples/变量赋值.md)
+  - [变量展开](makefile/examples/变量展开.md)
+  - [二次展开](makefile/examples/二次展开.md)
+  - [函数](makefile/examples/函数.md)
+  - [目标](makefile/examples/目标.md)
+  - [特殊目标](makefile/examples/特殊目标.md)
+  - [特殊变量](makefile/examples/特殊变量.md)
+  - [规则语法](makefile/examples/规则语法.md)
+  - [指令](makefile/examples/指令.md)
+  - [条件控制](makefile/examples/条件控制.md)
+  - [注释](makefile/examples/注释.md)
 
 ## MASM
 
@@ -106,7 +121,7 @@
 ## JavaScript
 
 - [javascript](javascript/README.md)
-  - [json](json.md)
+  - [json](javascript/json.md)
 
 ## perl
 
@@ -126,6 +141,15 @@
 ## python
 
 - [python](python/SUMMARY.md)
+  - [Python 教程笔记](python/examples/python%20tutorial.md)
+
+## Rust
+
+- [Rust](Rust/README.md)
+
+## SystemTap
+
+- [SystemTap 示例](systemtap/README.md)
 
 ## tcl
 
