@@ -13,7 +13,7 @@
 | 主题 | 示例 |
 | --- | --- |
 | 汇编 | [x86 与 GNU 汇编](ASM/README.md)、[NASM](NASM/examples/) |
-| Bash、C、Go | [Bash](bash/examples/)、[C](C/examples/)、[Go](go/examples/) |
+| Bash、C | [Bash](bash/examples/)、[C](C/examples/) |
 | Python、Rust | [Python](python/examples/)、[Rust](Rust/README.md) |
 | 构建和跟踪 | [Makefile](makefile/examples/)、[bpftrace](bpftrace/examples/)、[SystemTap](systemtap/README.md) |
 
