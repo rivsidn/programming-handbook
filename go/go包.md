@@ -40,6 +40,8 @@ $ tree -t
 
 **main.go** 文件.
 
+<!-- go-run: same-package/main.go -->
+
 ```go
 package main
 
@@ -49,6 +51,8 @@ func main() {
 ```
 
 **output.go** 文件.
+
+<!-- go-run: same-package/output.go -->
 
 ```go
 package main
