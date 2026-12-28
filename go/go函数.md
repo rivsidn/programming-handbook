@@ -1,6 +1,10 @@
-## Go函数
+# Go 函数
 
-### 函数基础
+## 入口函数
+
+**main.go**
+
+<!-- go-run: function-basics/main.go -->
 
 ```go
 package main
@@ -11,9 +15,18 @@ func main() {
     fmt.Println("hello world")
 }
 ```
-`main` 函数不能有返回值.
 
-### 函数返回值
+`main` 函数没有参数和返回值。在 `function-basics/` 运行，输出 `hello world`。
+
+```bash
+go run main.go
+```
+
+## 返回值
+
+**main.go**
+
+<!-- go-run: function-return/main.go -->
 
 ```go
 package main
@@ -31,13 +44,14 @@ func main() {
 }
 ```
 
-函数返回值示例.
+在 `function-return/` 运行，输出 `3`。
 
+```bash
+go run main.go
+```
 
-### 特殊函数
+## 初始化函数
 
 | 函数名称 | 说明                  |
 |----------|-----------------------|
 | init     | main 函数执行之前调用 |
-
-

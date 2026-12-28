@@ -1,10 +1,9 @@
 # Go
 
-- [go安装](go安装.md)
-- [go程序基础](go程序基础.md)
-- [go变量](go变量.md)
-- [go控制语句](go控制语句.md)
-- [go函数](go函数.md)
-- [go包](go包.md)
-- [go模块](go模块.md)
-- [go程序调试](go程序调试.md)
+- [Go 安装](go安装.md)
+- [Go 变量](go变量.md)
+- [Go 控制语句](go控制语句.md)
+- [Go 函数](go函数.md)
+- [Go 包](go包.md)
+- [Go 模块](go模块.md)
+- [Go 程序调试](go程序调试.md)

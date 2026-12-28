@@ -1,4 +1,6 @@
-## 安装
+# Go 程序调试
+
+## 安装 Delve
 
 ```bash
 # 设置模块代理
@@ -7,16 +9,17 @@ go env -w GOPROXY=https://goproxy.cn,direct
 go install github.com/go-delve/delve/cmd/dlv@latest
 ```
 
-## 使用
+## 调试流程
 
-### 开始调试
+### 启动调试
+
+在待调试程序的顶层目录运行。
 
 ```bash
-# 开始调试
-dlv debug ./cmd/kboot_build_bootfs
+dlv debug .
 ```
 
-### 调试命令
+### 断点与继续执行
 
 | 命令        | 说明     |
 |-------------|----------|
