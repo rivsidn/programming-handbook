@@ -39,7 +39,7 @@
   - [dot注释](dot/dot注释.md)
   - [dot基本示例](dot/dot基本示例.md)
   - [dot常用语法](dot/dot常用语法.md)
-  - [dot展示函数调用关系](dot/dot展示函数调用关系.md)
+  - [dot描述组网拓扑](dot/dot描述组网拓扑.md)
 
 ## elisp
 
@@ -90,6 +90,11 @@
   - [指令](makefile/examples/指令.md)
   - [条件控制](makefile/examples/条件控制.md)
   - [注释](makefile/examples/注释.md)
+
+## markdown
+
+- [markdown](markdown/README.md)
+  - [markdown文件链接中空格](markdown/markdown文件链接中空格.md)
 
 ## MASM
 
@@ -143,4 +148,8 @@
 
 - [tcl](tcl/README.md)
   - [tcl速查手册](tcl/tcl_handbook.md)
+
+## truss
+
+- [truss](truss/SUMMARY.md)
 
